@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Otis Blue",
+    "artist": "Otis Redding",
+    "genre": "Soul",
+    "sales": 2000000
+  },
+  {
+    "name": "So",
+    "artist": "Peter Gabriel",
+    "genre": "Pop",
+    "sales": 5000000
+  },
+  {
+    "name": "Abbey Road",
+    "artist": "The Beatles",
+    "genre": "Rock",
+    "sales": 31000000
+  }
+]
